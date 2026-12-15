@@ -1,0 +1,4 @@
+2026-12-14 10:30:00 | ERROR | database | Connection timeout
+2026-12-14 10:31:00 | WARNING | api | High response latency
+2026-12-14 10:32:00 | CRITICAL | authentication | Login service unavailable
+2026-12-14 10:33:00 | ERROR | database | Connection failed
